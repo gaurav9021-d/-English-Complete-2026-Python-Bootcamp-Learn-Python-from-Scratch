@@ -1,14 +1,17 @@
+import os
+
 import requests
 
 query = input("What type of news are you interested in today? ")
 
-API = "940312a9b1254b28a7c72736841aff37"
+api_key = os.getenv("NEWS_API_KEY")
+if not api_key:
+	raise RuntimeError("Set the NEWS_API_KEY environment variable before running this app.")
 
-url = f"https://newsapi.org/v2/everything?q={query}&from=2026-10-13&sortBy=publishedAt&apiKey={API}"
-
-print(url)
-
-r = requests.get(url)
+r = requests.get(
+	"https://newsapi.org/v2/everything",
+	params={"q": query, "from": "2026-10-13", "sortBy": "publishedAt", "apiKey": api_key},
+)
 
 data = r.json()
 

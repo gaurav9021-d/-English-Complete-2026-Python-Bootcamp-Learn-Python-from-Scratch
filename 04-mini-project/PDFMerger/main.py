@@ -1,6 +1,6 @@
 from PyPDF2 import PdfWriter
 
-merger =  pdfWriter()
+merger =  PdfWriter()
 
 pdfs = []
 

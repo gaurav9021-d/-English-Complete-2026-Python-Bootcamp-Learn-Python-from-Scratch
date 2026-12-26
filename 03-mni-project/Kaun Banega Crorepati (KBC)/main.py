@@ -31,4 +31,20 @@ for question in questions:
         print("Better luck next time!")
         break 
     print(f"You won {prizes[i]}")
-    i +=1    
+    i +=1
+
+
+# KBC Quiz Game
+# questions = all questions stored in nested list
+# prizes = prize money for each question
+# for loop = take one question at a time
+# question[0] = question text
+# question[1] = option A
+# question[2] = option B
+# question[3] = option C
+# question[4] = option D
+# question[5] = correct answer
+# input() = take answer from user
+# if/else = check answer
+# break = stop game if answer is wrong
+# i += 1 = move to next prize
